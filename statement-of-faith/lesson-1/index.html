@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bible · Our Statement of Faith · ColumbusU</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600;700&family=Merriweather:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--brick:#9D3321;--ink:#323232;--gray:#6D6E71;--line:#DEDDDA;--panel:#F4F3F1;--ok:#2F6B3A;--okbg:#E7F0E8;--nobg:#F6E6E2}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink)}
+body{font-family:"Alverata PE","Chaparral Pro",Merriweather,Georgia,serif;font-weight:300;font-size:16px;line-height:1.65}
+.ra{font-family:Raleway,"Helvetica Neue",Arial,sans-serif;text-transform:uppercase;font-weight:600;letter-spacing:.06em}
+a{color:var(--brick)}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #1F5FA8;outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:12px max(20px,calc((100% - 1120px)/2)) 10px}
+.top-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lockup{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}.lockup .mark{font-size:20px;font-weight:700;color:var(--brick);letter-spacing:.04em}.lockup .div{width:1px;height:28px;background:var(--line)}.lockup .name{font-size:10px;line-height:1.3;letter-spacing:.08em}
+.brand-text{font-size:13px;color:var(--ink)}
+.prog{display:flex;align-items:center;gap:10px;margin-top:10px}
+.bar{flex:1;height:6px;background:#EDECEA}
+.bar>i{display:block;height:100%;width:0;background:var(--brick);transition:width .3s}
+.small{font-size:11px;color:var(--gray)}
+.wrap{max-width:1160px;margin:0 auto;padding:32px 20px 48px;display:flex;flex-wrap:wrap;gap:32px 56px;align-items:flex-start}
+main{flex:999 1 560px;min-width:0;max-width:720px;display:flex;flex-direction:column;gap:40px}
+aside{flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font-size:40px;line-height:1.1}
+h2{margin:0;font-size:24px;line-height:1.25}
+.kicker{margin:0;font-size:12px;color:var(--brick);letter-spacing:.08em}
+.rule{width:48px;height:3px;background:var(--brick)}
+.lead{font-size:17px;margin:0}
+.meta{font-size:14px;color:var(--gray);margin:0}
+p{margin:0}
+.stack{display:flex;flex-direction:column;gap:14px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 18px;border:0;background:var(--brick);color:#fff;text-decoration:none;font-size:14px}
+.btn.dark{background:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.btn:disabled,.btn[aria-disabled="true"]{background:#C9C8C5;color:var(--ink);cursor:not-allowed;border:0}
+.box{border:1px solid var(--line);padding:18px}
+.box.top3{border-top:3px solid var(--brick)}
+.hex{display:flex;gap:6px}
+.parthead{display:flex;justify-content:space-between;align-items:baseline}
+.status{font-size:11px;color:var(--gray)}
+.status.done{color:var(--ok)}
+.video{position:relative;width:100%;aspect-ratio:16/9;background:#323232}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tlinks{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:-6px}
+.tlinks a,.tlinks summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:12px;text-decoration:none;cursor:pointer;list-style:none}
+.tlinks summary::-webkit-details-marker{display:none}
+.tlinks summary{color:var(--ink)}
+details.tx{width:100%}
+details.tx[open] summary{color:var(--brick)}
+.txbody{max-height:340px;overflow:auto;background:var(--panel);padding:14px 16px;font-size:15px;line-height:1.6}
+.txbody p+p{margin-top:10px}
+blockquote{margin:0;padding:4px 0 4px 16px;border-left:3px solid var(--brick);font-style:italic;font-size:19px;line-height:1.5}
+.panel{background:var(--panel);padding:14px 16px}
+.label{margin:0 0 4px;font-size:12px;color:var(--gray)}
+.act{border:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:14px}
+.acthead{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border:1px solid var(--ink);background:#fff;font-size:13px}
+.chip[aria-pressed="true"]{border:2px solid var(--brick);background:#fff;color:var(--brick)}
+.chip.used{visibility:hidden}
+.blank{display:inline-block;min-width:110px;min-height:34px;padding:0 8px;border:0;border-bottom:2px dashed var(--gray);background:var(--panel);font-family:inherit;font-weight:700;vertical-align:baseline}
+.blank.filled{border-bottom:2px solid var(--brick);background:#fff}
+.blank.right{border-bottom-color:var(--ok);background:var(--okbg)}
+.blank.wrong{border-bottom-color:var(--brick);background:var(--nobg)}
+.cloze{font-size:16px;line-height:2.4}
+.opt{min-height:48px;text-align:left;padding:10px 14px;border:1px solid var(--ink);background:#fff;font-size:15px;line-height:1.4}
+.opt[aria-pressed="true"]{border:2px solid var(--brick)}
+.opt.right{border:2px solid var(--ok);background:var(--okbg)}
+.opt.wrong{border:2px solid var(--brick);background:var(--nobg)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bin{min-height:72px;border:1px dashed var(--gray);background:var(--panel);padding:8px;text-align:center;font-size:12px;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center}
+.bin .placed{font-family:inherit;text-transform:none;letter-spacing:0;font-weight:300;font-size:13px;line-height:1.3;border:0;background:none;padding:2px;text-align:center}
+.bin.right{border:1px solid var(--ok);background:var(--okbg)}
+.bin.wrong{border:1px solid var(--brick);background:var(--nobg)}
+.fb{padding:12px 14px;font-size:15px;line-height:1.5}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--nobg)}
+.fb:empty{display:none}
+label.match{display:flex;flex-direction:column;gap:6px;font-size:15px}
+select{min-height:46px;padding:0 10px;border:1px solid var(--ink);background:#fff;font-size:16px;max-width:100%}
+.flight{background:var(--ink);color:#fff;padding:22px 18px;display:flex;flex-direction:column;gap:14px}
+.flight .opt{background:transparent;color:#fff;border-color:#fff}
+.flight .opt[aria-pressed="true"]{border:2px solid #fff;background:#4a4a4a}
+.flight .opt.right{background:var(--ok);border-color:var(--okbg)}
+.flight .opt.wrong{background:var(--brick);border-color:var(--nobg)}
+.flight .fb{color:var(--ink)}
+.flight .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.order-row{display:flex;align-items:center;gap:8px;border:1px solid #fff;padding:6px 8px}
+.order-row span{flex:1;font-size:15px;line-height:1.4}
+.order-row button{min-width:44px;min-height:44px;border:1px solid #888;background:transparent;color:#fff}
+.order-row.right{background:var(--ok)}
+.order-row.wrong{background:var(--brick)}
+.fcbar{flex:1;height:6px;background:#555}.fcbar>i{display:block;height:100%;background:#fff;width:0}
+.outline ol{margin:0;padding:0;list-style:none;font-size:15px;line-height:1.4}
+.outline li{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #EDECEA}
+.outline li:last-child{border-bottom:0}
+.outline a{color:var(--ink);text-decoration:none}
+.outline li.current{border-left:3px solid var(--brick);padding-left:10px}
+.outline li.current a{color:var(--brick);font-weight:700}
+.outline .tick{color:var(--ok)}
+.series ol{margin:0;padding-left:22px;font-size:14px;line-height:1.9}
+.series li.here{font-weight:700;color:var(--brick)}
+.checks{list-style:none;padding:0;margin:0;font-size:14px;line-height:1.9}
+.checks li::before{content:"○ ";color:var(--gray)}
+.checks li.ok::before{content:"✓ ";color:var(--ok)}
+.namefield{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.namefield input{min-height:48px;padding:0 12px;border:1px solid var(--ink);font-size:16px}
+.next{display:block;text-decoration:none;color:var(--ink);background:var(--panel);padding:18px}
+footer{border-top:1px solid var(--line);padding:20px;text-align:center;font-size:11px;color:var(--gray)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:600px){h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="top-row">
+<a href="https://cabcwaco.org/" target="_top" class="lockup" aria-label="Columbus Avenue Baptist Church home"><span class="ra mark">CABC</span><span class="div" aria-hidden="true"></span><span class="ra name">Columbus Avenue<br>Baptist Church</span></a>
+<span class="ra brand-text">ColumbusU</span>
+</div>
+<div class="prog"><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span class="ra small" id="ptext">0 of 5 parts</span></div>
+</header>
+
+<div class="wrap">
+<main>
+
+<section class="stack" aria-labelledby="title">
+<div class="hex" aria-hidden="true">
+<svg width="22" height="24" viewBox="0 0 22 24"><path d="M11 1 21 6.5v11L11 23 1 17.5v-11Z" fill="#9D3321"/></svg>
+<svg width="22" height="24" viewBox="0 0 22 24"><path d="M11 1 21 6.5v11L11 23 1 17.5v-11Z" fill="none" stroke="#6D6E71" stroke-width="1.5"/></svg>
+<svg width="22" height="24" viewBox="0 0 22 24"><path d="M11 1 21 6.5v11L11 23 1 17.5v-11Z" fill="none" stroke="#6D6E71" stroke-width="1.5"/></svg>
+<svg width="22" height="24" viewBox="0 0 22 24"><path d="M11 1 21 6.5v11L11 23 1 17.5v-11Z" fill="none" stroke="#6D6E71" stroke-width="1.5"/></svg>
+<svg width="22" height="24" viewBox="0 0 22 24"><path d="M11 1 21 6.5v11L11 23 1 17.5v-11Z" fill="none" stroke="#6D6E71" stroke-width="1.5"/></svg>
+<svg width="22" height="24" viewBox="0 0 22 24"><path d="M11 1 21 6.5v11L11 23 1 17.5v-11Z" fill="none" stroke="#6D6E71" stroke-width="1.5"/></svg>
+</div>
+<p class="ra kicker">Our Statement of Faith · Lesson 1 of 6</p>
+<h1 class="ra" id="title">The Bible</h1>
+<div class="rule"></div>
+<p class="lead">Why does Columbus Avenue call the Bible our final authority? Learn what our statement of faith says about Scripture, why we trust it, and how to read it with Jesus at the center.</p>
+<p class="meta">Dr. Josh Vaughan · About 40 minutes · 5 short videos · 5 activities and a Flight Check</p>
+<a class="btn ra" id="continue" href="#part1">Start the lesson</a>
+</section>
+
+<section class="box top3" aria-labelledby="goals">
+<h2 class="ra" id="goals" style="font-size:15px;margin-bottom:8px">In this lesson you will</h2>
+<ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.6">
+<li>Name what our statement of faith says about Scripture</li>
+<li>Explain why the Bible is the final authority</li>
+<li>Tell Scripture apart from tradition, reason and experience</li>
+<li>Give the reasons we trust the Bible</li>
+<li>Read the whole Bible with Christ at the center</li>
+</ul>
+</section>
+
+<!-- PART 1 -->
+<section class="stack" id="part1" aria-labelledby="h1p">
+<div class="parthead"><p class="ra kicker">Part 1</p><span class="ra status" data-status="p1">Not started</span></div>
+<h2 class="ra" id="h1p">What we confess</h2>
+<div class="video"><iframe src="https://embed.ustudio.com/embed/DoKipXM30iTy/UyPyR4TRuvLR" title="Part 1: What we confess (video)" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
+<div class="tlinks">
+<a href="transcripts/lesson-1-part-1-transcript.txt" download class="ra" style="color:var(--brick)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download transcript</a>
+<details class="tx"><summary class="ra"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3.5h10M3 6.5h10M3 9.5h10M3 12.5h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Read transcript</summary><div class="txbody" tabindex="0"><p>Welcome to our walkthrough of the statement of faith for Columbus Avenue Baptist Church. I hope that throughout these sessions, you will be both challenged and informed as we study what it is that our church believes about some important subjects in Christian faith</p><p>Well, I remember well the time that my wife, Christie, and I were looking to buy our first house. We would walk into a house and begin to, uh, look around and see what was there. I would get my hopes up, thinking that this was the place. But I began to learn as I walked with- walked through Christie with these different houses, that there were certain indicators that if, well, not met, then it was definitely not a house that we were going to buy.</p><p>Uh, for example, if she walked in, it didn&#x27;t matter how much she said she liked it or, uh, commented to the realtor about things. If she didn&#x27;t go into the bathrooms and inspect the bathrooms, then this was not a house that we were going to buy, and I didn&#x27;t need to worry about getting my hopes up. But when she wa- went in and began to inspect the bathrooms and began to, uh, place furniture around the room in her head, then I knew that this was one that we would be seriously considering.</p><p>Well, in many ways, what we are doing as we do a walkthrough our statement of faith is we are inspecting the house. Uh, we are seeing where the furniture fits and, uh, how it is that we relate to it. Uh, we will go through different, uh, different, uh, sections of our statement of faith and, uh, begin to explore and see, uh, where it is that we might fit in with these things.</p><p>This particular session is a follow-on to our Deep Roots, uh, mini-mester that we did a while back. You can find that on our website. Uh, in that particular session, we explored the history of our statement of faith, where it came from and how it functions. Uh, this particular session, the walkthrough, won&#x27;t focus on those items, but we&#x27;re going to look at the specific articles in our statement of faith and what they teach and help us to understand what we believe.</p><p>So with that, uh, let&#x27;s look at the first, uh, the first session or the first, uh, article in our statement of faith. It&#x27;s the article about the Bible It&#x27;s important that this one goes first because it is the foundation for everything else that follows. And there&#x27;s the article on statement of faith in our, uh, s- sorry, the article on the Bible in our statement of faith reads this way, &quot;The Holy Bible was written by men divinely inspired and is the record of God&#x27;s revelation of Himself to man.</p><p>It is a perfect treasure of divine instruction. It has God for its author, salvation for its end, and truth without any mixture of error for its matter. It reveals the principles by which God judges us, and therefore is and will remain to the end of the world the true center of Christian union and the supreme standard by which all human conduct, creeds, and religious opinions should be tried.</p><p>The criterion by which the Bible is to be interpreted is Jesus Christ.&quot; What we&#x27;re affirming here is that the Bible serves as our standard, uh, and as our guide. Uh, it is the, the mechanism by which we judge, uh, all other statements, including our own statement of faith. Uh, the Bible itself serves as our final authority, and we judge even the authority of our statement of faith against it This has some practical implications.</p></div></details>
+</div>
+<p>Our statement of faith opens with Scripture, because everything else we believe stands on it. One line sums it up:</p>
+<blockquote>It has God for its author, salvation for its end, and truth without any mixture of error for its matter.</blockquote>
+<div class="panel"><p class="ra label">Key word</p><p style="font-size:15px"><strong style="font-weight:700">Inspired</strong> means God-breathed. "All Scripture is inspired by God" (2 Timothy 3:16).</p></div>
+<div class="act" id="a1">
+<div class="acthead"><p class="ra kicker">Drag the words · Complete the article</p><span class="ra status">Scored</span></div>
+<p class="cloze">The Holy Bible has <button class="blank" data-answer="God" aria-label="Blank 1">&nbsp;</button> for its author, <button class="blank" data-answer="salvation" aria-label="Blank 2">&nbsp;</button> for its end, and <button class="blank" data-answer="truth" aria-label="Blank 3">&nbsp;</button> without any mixture of error for its matter. It is the <button class="blank" data-answer="supreme standard" aria-label="Blank 4">&nbsp;</button> by which all human conduct, creeds and religious opinions should be tried.</p>
+<p class="small hint">Tap a word, then tap the blank it belongs in. Tap a filled blank to clear it.</p>
+<div class="chips" role="group" aria-label="Word bank">
+<button class="chip ra">salvation</button><button class="chip ra">tradition</button><button class="chip ra">God</button><button class="chip ra">supreme standard</button><button class="chip ra">truth</button><button class="chip ra">experience</button>
+</div>
+<button class="btn dark ra check">Check</button>
+<p class="fb" role="status"></p>
+</div>
+</section>
+
+<!-- PART 2 -->
+<section class="stack" id="part2" aria-labelledby="h2p">
+<div class="parthead"><p class="ra kicker">Part 2</p><span class="ra status" data-status="p2">Not started</span></div>
+<h2 class="ra" id="h2p">Trust your instruments</h2>
+<div class="video"><iframe src="https://embed.ustudio.com/embed/DoKipXM30iTy/UIrNIgHiJXyT" title="Part 2: Trust your instruments (video)" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
+<div class="tlinks">
+<a href="transcripts/lesson-1-part-2-transcript.txt" download class="ra" style="color:var(--brick)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download transcript</a>
+<details class="tx"><summary class="ra"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3.5h10M3 6.5h10M3 9.5h10M3 12.5h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Read transcript</summary><div class="txbody" tabindex="0"><p>Maybe, uh, a story could help to see this. As a young man, I was really interested in aviation, and a friend of mine, uh, purchased for me a discovery flight. I got to, uh, get in an airplane for the very first time, and, uh, to, uh, s- experience what it was like to go through the pre-flight check. And then the instructor, who knew that I had, uh, spent some time in some simulators, allowed me to control the airplane as, uh, we took off and soared up, uh, into the sky.</p><p>We flew around Galveston Island, where I was from, and it was amazing to get to see sights around the island that I&#x27;d seen from the ground, uh, now getting to see from the air. One of the greatest thrills of my life. And the instructor was, uh, well, doing what, uh, she did. I don&#x27;t really know exactly what that was.</p><p>She was letting me, uh, fly the airplane, and, uh, she was looking outside and busying herself with instruments. At one particular point as we were flying that afternoon, we flew right into a cloud bank. Now, it might sound, uh, from the outside to be a pretty exciting kinda thing to fly through those fluffy white clouds, but if you&#x27;ve ever been in the pilot seat of an aircraft when you fly into a cloud, it&#x27;s not fluffy and white, it&#x27;s white everywhere.</p><p>Uh, the whole, uh, the whole screen is, uh, is whited out, and you can&#x27;t see anything. In that moment, it was functionally being blind, and I really wasn&#x27;t sure what to do. I looked over at the instructor, but she didn&#x27;t seem too, uh, too concerned about what was going on. Uh, I looked back out and still couldn&#x27;t see where we were going, and I looked back again, and I think this time she noticed that I was, uh, getting a little nervous.</p><p>And so I said, &quot;What do I do?&quot; And she responded with the really simple instructions. She said, &quot;Just make a 180-degree turn.&quot; Well, that&#x27;s really nice. But then I said to her, &quot;How do I know that I&#x27;ve turned 180 degrees?&quot; And then she pointed out the really important instrument on the panel of all the instruments.</p><p>It was the compass. And she said, &quot;Move this from here all the way to here.&quot; And so I began to make that turn, and sure enough, we flew right out of that cloud bank, and I was able to continue my flight. She was teaching me a really important lesson about flying, one that pilots have to learn. You have to trust your instruments, not your instincts.</p><p>In fact, there have been many a pilots who have flown their airplanes right into the ground because they were trusting their instincts instead of their instruments. But when it comes to what we believe about the Bible, what we are saying is the, the Bible is our instruments. Uh, it is how we calibrate, how we know where we are and how to navigate in life.</p><p>Much of life is flying in the clouds, where we don&#x27;t necessarily know which way is up or down, which way to go. Sometimes that&#x27;s exciting and fun, other times it&#x27;s terrifying and quite dangerous. And so what God has done for us in the Bible is provided us the instruments. He&#x27;s provided us the guide. In fact, it is the perfect guide for us in all matters of life and faith.</p><p>Our statement of faith says, &quot;It is a perfect treasure of divine instruction. It has God for its author, salvation for its end, and truth without any mixture of error for its matter.&quot; The Bible affirms this about itself in 2 Timothy chapter 3, verses 16 and 17, which says, &quot;All scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.&quot;</p></div></details>
+</div>
+<p>Inside a cloud bank a pilot can't trust his instincts; he trusts the compass. Scripture is the instrument God gave us for all of life and faith.</p>
+<div class="act" id="a2">
+<div class="acthead"><p class="ra kicker">Multiple choice · The cloud bank</p><span class="ra status">Scored</span></div>
+<fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px" data-q="q1">
+<legend style="padding:0;margin-bottom:8px;font-size:16px">1. In Josh's story, what got the plane out of the cloud bank?</legend>
+<button class="opt" data-right="0">Trusting his instincts about which way was up</button>
+<button class="opt" data-right="1">Following the compass through a 180-degree turn</button>
+<button class="opt" data-right="0">Climbing above the clouds</button>
+</fieldset>
+<fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px" data-q="q2">
+<legend style="padding:0;margin-bottom:8px;font-size:16px">2. According to 2 Timothy 3:16–17, Scripture equips us for</legend>
+<button class="opt" data-right="0">Most good works, alongside other guides</button>
+<button class="opt" data-right="1">Every good work</button>
+<button class="opt" data-right="0">Matters of worship only</button>
+</fieldset>
+<button class="btn dark ra check">Check</button>
+<p class="fb" role="status"></p>
+</div>
+</section>
+
+<!-- PART 3 -->
+<section class="stack" id="part3" aria-labelledby="h3p">
+<div class="parthead"><p class="ra kicker">Part 3</p><span class="ra status" data-status="p3">Not started</span></div>
+<h2 class="ra" id="h3p">Tradition, reason and experience</h2>
+<div class="video"><iframe src="https://embed.ustudio.com/embed/DoKipXM30iTy/U41NhNSemHFa" title="Part 3: Tradition, reason and experience (video)" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
+<div class="tlinks">
+<a href="transcripts/lesson-1-part-3-transcript.txt" download class="ra" style="color:var(--brick)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download transcript</a>
+<details class="tx"><summary class="ra"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3.5h10M3 6.5h10M3 9.5h10M3 12.5h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Read transcript</summary><div class="txbody" tabindex="0"><p>The Bible, uh, is God&#x27;s gift to us so that we might be complete and equipped for every good work. Now, what we confess about the Bible, that it is our final authority, is not necessarily what all Christians everywhere will, uh, confess, and certainly not what all people everywhere will confess. Uh, for instance, uh, in the Roman Catholic tradition, different than ours, uh, they will hold the Bible as an authority, uh, alongside of, uh, tradition, the traditional teachings of the church.</p><p>Uh, the Bible, uh, and tradition go together The early Protestant reformers would see the problem with this because the tradition of the Roman Catholic Church would frequently, uh, contradict itself as well as the Bible. And they said, &quot;No, it&#x27;s not a tradition plus the Bible. Uh, the Bible is greater than tradition, and the Bible becomes that final authority.&quot;</p><p>Uh, in our broader culture across, uh, across the Western world, the influence of a particular philosophy that might be described as modernism has had a tremendous effect in our own context. In modernism, the Bible isn&#x27;t the final authority, uh, but rather reason is the final authority. Uh, this would be the influence of science, if you will, which has given us many great gains.</p><p>But what we are affirming about the Bible is that the Bible is greater than reason. We&#x27;re not saying reason is, uh, not an important source of knowledge and information, but when it comes to, uh, the, the, the relationship between reason and the Bible, uh, the Bible is the final authority, even over human reason.</p><p>Just like the Roman Catholic tradition, which contradicts itself and has been updated over many... a series of many years, so also has human reason. Human reason continues to, uh, to be modified and changed, and so it can&#x27;t provide the kind of grounding and guide for our life that the Bible can. There&#x27;s a new influence that has begun to, uh, influence our culture, and some would refer to this as post-modernism or late modernism.</p><p>In this particular influence in our culture, it&#x27;s not so much reason that takes the, the, the role of final authority, uh, but rather personal experience. And this marker is dying here</p><p>I&#x27;ll have to get another marker for our next, uh, next time together. Uh, experience, uh, is the new authority that is competing for, uh, the guide in our own culture and life. Oftentimes, this is expressed by someone saying, &quot;I need to be true to myself,&quot; or allowing feelings to dictate or determine what someone understands to be true of themselves or of the world around them.</p><p>We&#x27;re not saying that feelings don&#x27;t matter or that experiences don&#x27;t matter, not, not at all. But what we are saying is that the Bible is the authority even over our experience. So that&#x27;s what we are confessing when we say that the Bible is our final authority. It&#x27;s our final authority over human traditions, over human reason, and over human experience.</p></div></details>
+</div>
+<p>Three other voices compete for the place Scripture holds. They matter, but they answer to it.</p>
+<div role="img" aria-label="Scripture sits above tradition, reason and experience, which answer to it" style="display:flex;flex-direction:column;gap:8px">
+<div style="background:var(--brick);color:#fff;padding:14px;text-align:center"><p class="ra" style="font-size:16px">Scripture</p><p style="font-size:13px">Final authority</p></div>
+<p class="ra small" style="text-align:center">They answer to it</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+<div class="ra" style="background:var(--ink);color:#fff;padding:12px 4px;text-align:center;font-size:12px">Tradition</div>
+<div class="ra" style="background:var(--ink);color:#fff;padding:12px 4px;text-align:center;font-size:12px">Reason</div>
+<div class="ra" style="background:var(--ink);color:#fff;padding:12px 4px;text-align:center;font-size:12px">Experience</div>
+</div>
+</div>
+<div class="act" id="a3">
+<div class="acthead"><p class="ra kicker">Sort · Who's speaking?</p><span class="ra status">Scored</span></div>
+<p class="small hint" style="font-size:14px">Tap a statement, then tap the authority it leans on.</p>
+<div class="stack" style="gap:8px" role="group" aria-label="Statements">
+<button class="opt stmt" data-bin="experience">"This feels right to me, whatever the Bible says."</button>
+<button class="opt stmt" data-bin="tradition">"The church has always taught it this way, so that settles it."</button>
+<button class="opt stmt" data-bin="reason">"Science has moved past what the Bible says."</button>
+<button class="opt stmt" data-bin="scripture">"All Scripture is inspired by God and is profitable for teaching."</button>
+</div>
+<div class="grid2" role="group" aria-label="Authorities">
+<button class="bin ra" data-bin="scripture">Scripture</button>
+<button class="bin ra" data-bin="tradition">Tradition</button>
+<button class="bin ra" data-bin="reason">Reason</button>
+<button class="bin ra" data-bin="experience">Experience</button>
+</div>
+<button class="btn dark ra check">Check</button>
+<p class="fb" role="status"></p>
+</div>
+</section>
+
+<!-- PART 4 -->
+<section class="stack" id="part4" aria-labelledby="h4p">
+<div class="parthead"><p class="ra kicker">Part 4</p><span class="ra status" data-status="p4">Not started</span></div>
+<h2 class="ra" id="h4p">Why we trust it</h2>
+<div class="video"><iframe src="https://embed.ustudio.com/embed/DoKipXM30iTy/UVVa2WSMMkk7" title="Part 4: Why we trust it (video)" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
+<div class="tlinks">
+<a href="transcripts/lesson-1-part-4-transcript.txt" download class="ra" style="color:var(--brick)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download transcript</a>
+<details class="tx"><summary class="ra"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3.5h10M3 6.5h10M3 9.5h10M3 12.5h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Read transcript</summary><div class="txbody" tabindex="0"><p>We are able to say that because of what the Bible says about itself, that it is indeed God-breathed or inspired by God. This is why we can say that the Bible is truth without any mixture of error. But it does raise an important question. Why do we trust it to be true? Well, there&#x27;s a few reasons that, uh, that help us navigate this.</p><p>First, the Bible itself claims to be true. Psalm 19:7 expresses it this way</p><p>&quot;The instruction of the Lord is perfect, renewing one&#x27;s life. The testimony of the Lord is trustworthy, making the inexperienced wise.&quot; That&#x27;s what the Old Testament, uh, this Old Testament passage from Psalms declares about it, but it&#x27;s also what Jesus taught about it. In Matthew chapter five, verses 17 and 18, Jesus says, &quot;Don&#x27;t think that I came to abolish the Law or the Prophets.&quot;</p><p>That&#x27;s a reference to the Old Testament. &quot;I did not come to abolish, but to fulfill. For truly, I tell you, until heaven and earth pass away, not the smallest letter or one stroke of a letter will pass away from the Law until all things are accomplished.&quot; One particular Christian scholar has put the matter this way, &quot;The first and foremost reason why Christians believe in the divine inspiration and authority of Scripture is because of what Jesus Christ Himself said.&quot;</p><p>The reason why we trust the Bible is because Jesus did. And Jesus, being the only one to ever die and rise from the dead and then not die again, He serves as the final authority Himself. And so when Jesus says that we can trust the Bible, we know that we can indeed trust what it says. And that&#x27;s why our statement of faith ends with that last line, uh, the, the statement of faith article on what we believe about the Bible.</p></div></details>
+</div>
+<p>We trust the Bible first because Jesus did. He came not to abolish the Law and the Prophets but to fulfill them, and His resurrection settles whose word we can rely on.</p>
+<div class="panel"><p class="ra label">Psalm 19:7 · CSB</p><p style="font-style:italic;font-size:17px;line-height:1.6">The instruction of the Lord is perfect, renewing one's life; the testimony of the Lord is trustworthy, making the inexperienced wise.</p></div>
+<div class="act" id="a4">
+<div class="acthead"><p class="ra kicker">Match · Verse to claim</p><span class="ra status">Scored</span></div>
+<label class="match"><strong style="font-weight:700">2 Timothy 3:16</strong><select data-answer="breathed"><option value="">Choose…</option><option value="fulfill">Jesus fulfills the Law and Prophets</option><option value="breathed">Scripture is God-breathed</option><option value="perfect">God's instruction is perfect</option></select></label>
+<label class="match"><strong style="font-weight:700">Psalm 19:7</strong><select data-answer="perfect"><option value="">Choose…</option><option value="fulfill">Jesus fulfills the Law and Prophets</option><option value="breathed">Scripture is God-breathed</option><option value="perfect">God's instruction is perfect</option></select></label>
+<label class="match"><strong style="font-weight:700">Matthew 5:17–18</strong><select data-answer="fulfill"><option value="">Choose…</option><option value="fulfill">Jesus fulfills the Law and Prophets</option><option value="breathed">Scripture is God-breathed</option><option value="perfect">God's instruction is perfect</option></select></label>
+<button class="btn dark ra check">Check</button>
+<p class="fb" role="status"></p>
+</div>
+</section>
+
+<!-- PART 5 -->
+<section class="stack" id="part5" aria-labelledby="h5p">
+<div class="parthead"><p class="ra kicker">Part 5</p><span class="ra status" data-status="p5">Not started</span></div>
+<h2 class="ra" id="h5p">Christ at the center</h2>
+<div class="video"><iframe src="https://embed.ustudio.com/embed/DoKipXM30iTy/UrFzX9G8ZEqI" title="Part 5: Christ at the center (video)" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div>
+<div class="tlinks">
+<a href="transcripts/lesson-1-part-5-transcript.txt" download class="ra" style="color:var(--brick)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Download transcript</a>
+<details class="tx"><summary class="ra"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3.5h10M3 6.5h10M3 9.5h10M3 12.5h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Read transcript</summary><div class="txbody" tabindex="0"><p>It ends by saying, &quot;The criterion by which the Bible is to be interpreted is Jesus Christ.&quot; This is a way of saying that we interpret the Bible the way that Jesus did, which means that all of it points to Him. That&#x27;s what&#x27;s taught in Luke chapter 24, verses 27 and verse 44. It says this: &quot;Then, beginning with Moses and all the Prophets, He interpreted for them the things concerning Himself and all the Scriptures.</p><p>He told them, &#x27;These are my words that I spoke to you while I was with you, that everything written about me in the Law of Moses, the Prophets, and the Psalms must be fulfilled.&#x27;&quot; Jesus Himself said that Scripture points to Him. Now, our statement of faith is built on what&#x27;s known as the Baptist Faith and Message from 1963.</p><p>In the year 2000, that statement was updated by Baptists nationally, and this particular line, the line that says, &quot;The criterion by which the Bible is to be interpreted as Jesus Himself,&quot; that line was clarified to say this: &quot;All Scripture is a testimony to Christ, who is Himself the focus of divine revelation.&quot;</p><p>This clarification was necessary because some people have taken the language of Jesus being the criterion by which to interpret the Bible to mean that the life and ministry of Jesus is more the Bible than the rest of the Bible. In effect, they would say that the teachings of Jesus, uh, that are found in the Gospels, Matthew, Mark, Luke, and John, they serve as the final authority, and the other parts of the Bible are lesser authority.</p><p>In fact, some folks who would take this approach would use the teachings of Jesus to exclude the teachings of the Apostle Paul on important subjects, such as how to structure the church, and the nature of morality, and how it is that we are to relate to one another. To do this is to turn Jesus against the rest of the Bible, and in fact, to make a new kind of criterion.</p><p>Rather than saying that the Bible is all pointing to Jesus, they, in effect, uh, sideline large sections of the Bible in favor of just the teachings of Jesus. But that&#x27;s not what Jesus did. That&#x27;s not how he interpreted the Bible. That&#x27;s not how we do it either. In fact, the scriptures itself doesn&#x27;t allow for this.</p><p>In 2 Peter 3:15-16, uh, the Apostle Peter refers to the writings of Paul, and he does so as if they are scripture itself. Here&#x27;s what Peter says Also, regard the patience of our Lord as salvation. Just as our dear brother Paul has written to you according to the wisdom given to him, he speaks about these things in all his letters.</p><p>There are some things hard to understand in them. The untaught and unstable will twist them to their own destruction as they also do, and here&#x27;s the key line, with the rest of the scriptures. Peter was aware of Paul&#x27;s writings, those that we have that form the bulk of our New Testament, and he referred to them as the rest of the scriptures.</p><p>Even in the first century, the writings that we know of as the New Testament were viewed on par with the rest of the Bible, and so we have every reason to trust the entire Bible as the word of God, and we ought not to take part of it and make it more significant and more important than others. And so we hold up the Bible as the final authority.</p><p>It is our guide, whether we are flying in a sunny day and everything is clear and we know exactly where we are, or we find ourself in the midst of the clouds in a storm. Uh, either way, the Bible serves as our perfect guide and one that we can trust, and that&#x27;s what we believe about the Bible</p></div></details>
+</div>
+<p>"The criterion by which the Bible is to be interpreted is Jesus Christ." All of Scripture points to Him. Jesus is the key to reading the whole Bible, not a filter for setting parts of it aside.</p>
+<div class="act" id="a5">
+<div class="acthead"><p class="ra kicker">Branching scenario · In the cloud bank</p><span class="ra status">Scored</span></div>
+<div id="a5stage" class="stack" aria-live="polite"></div>
+<p class="fb" role="status"></p>
+</div>
+</section>
+
+<!-- FLIGHT CHECK -->
+<section class="flight" id="flight" aria-labelledby="hfc">
+<p class="ra" style="font-size:12px;letter-spacing:.08em">Flight Check</p>
+<h2 class="ra" id="hfc" style="font-size:22px">Help a friend find their bearings</h2>
+<p style="font-size:15px">Six questions, scored on the spot. Score 80% or better (5 of 6) to finish the lesson. You can retry.</p>
+<div style="display:flex;align-items:center;gap:10px"><div class="fcbar" aria-hidden="true"><i id="fcbar"></i></div><span class="ra" style="font-size:11px" id="fccount">Question 1 of 6</span></div>
+<div id="fcstage" class="stack" aria-live="polite"></div>
+<p class="fb" role="status" id="fcfb"></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ra" id="fccheck" style="flex:1 1 160px">Check answer</button><button class="btn ghost ra" id="fcnext" style="flex:1 1 160px" hidden>Next question</button></div>
+</section>
+
+<!-- FINISH -->
+<section class="box top3 stack" id="finish" aria-labelledby="hfin">
+<h2 class="ra" id="hfin" style="font-size:20px">Finish the course</h2>
+<p style="font-size:15px">Finish all five parts and pass the Flight Check to unlock your completion form and certificate.</p>
+<ul class="checks" id="checks">
+<li data-k="p1">Part 1 · What we confess</li><li data-k="p2">Part 2 · Trust your instruments</li><li data-k="p3">Part 3 · Tradition, reason and experience</li><li data-k="p4">Part 4 · Why we trust it</li><li data-k="p5">Part 5 · Christ at the center</li><li data-k="fc">Flight Check (80% or better)</li>
+</ul>
+<div class="namefield"><label for="certname" class="ra" style="font-size:12px">Your name, as it should appear on your certificate</label><input id="certname" autocomplete="name"></div>
+<a class="btn ra" id="submitbtn" href="https://forms.cloud.microsoft/r/L1nXvdXMQ9" target="_blank" rel="noopener" aria-disabled="true">Submit my completion</a>
+<button class="btn ghost ra" id="certbtn" disabled>Download certificate</button>
+<p class="small" style="font-size:13px">Submitting the form lets our ColumbusU team know you finished. Your progress is saved in this browser only.</p>
+<button class="small" id="reset" style="align-self:flex-start;border:0;background:none;text-decoration:underline;padding:8px 0">Reset my progress</button>
+</section>
+
+<a class="next" href="#" aria-disabled="true"><p class="ra label">Next lesson</p><p class="ra" style="font-size:18px;color:var(--brick)">2 · The Triune God</p><p class="small" style="font-size:13px">Coming soon</p></a>
+</main>
+
+<aside>
+<nav class="box outline" aria-label="Lesson outline">
+<h2 class="ra label" style="font-size:13px;margin-bottom:8px">Lesson outline</h2>
+<ol id="outline">
+<li data-k="p1"><a href="#part1">1 · What we confess</a><span class="tick"></span></li>
+<li data-k="p2"><a href="#part2">2 · Trust your instruments</a><span class="tick"></span></li>
+<li data-k="p3"><a href="#part3">3 · Tradition, reason and experience</a><span class="tick"></span></li>
+<li data-k="p4"><a href="#part4">4 · Why we trust it</a><span class="tick"></span></li>
+<li data-k="p5"><a href="#part5">5 · Christ at the center</a><span class="tick"></span></li>
+<li data-k="fc"><a href="#flight">Flight Check</a><span class="tick"></span></li>
+<li data-k="fin"><a href="#finish">Finish the course</a><span class="tick"></span></li>
+</ol>
+</nav>
+<div class="panel series">
+<p class="ra label" style="font-size:13px;margin-bottom:6px">Our Statement of Faith</p>
+<ol><li class="here">The Bible</li><li>The Triune God</li><li>God the Father</li><li>Jesus Christ</li><li>The Holy Spirit</li><li>Human Beings</li></ol>
+</div>
+</aside>
+</div>
+
+<footer class="ra">Columbus Avenue Baptist Church · Waco, Texas</footer>
+
+<script>
+(function(){
+var KEY='columbusu-sof-1';
+var S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var PARTS=['p1','p2','p3','p4','p5'];
+function render(){
+  var n=PARTS.filter(function(k){return S[k]}).length;
+  document.getElementById('pbar').style.width=(n/5*100)+'%';
+  document.getElementById('ptext').textContent=n+' of 5 parts';
+  PARTS.forEach(function(k){var el=document.querySelector('[data-status="'+k+'"]'); if(el){el.textContent=S[k]?'Done':'Not started'; el.classList.toggle('done',!!S[k]);}});
+  var all=n===5&&S.fc;
+  document.querySelectorAll('#checks li').forEach(function(li){li.classList.toggle('ok',!!S[li.dataset.k])});
+  var cur=null;
+  document.querySelectorAll('#outline li').forEach(function(li){var k=li.dataset.k;var d=k==='fin'?all:!!S[k];li.querySelector('.tick').textContent=d?'✓':'';li.classList.remove('current');if(!d&&!cur){cur=li}});
+  if(cur)cur.classList.add('current');
+  var c=document.getElementById('continue');
+  if(cur){c.textContent=n===0&&!S.fc?'Start the lesson':'Continue: '+cur.querySelector('a').textContent.replace(/^\d · /,'');c.href=cur.querySelector('a').getAttribute('href')}else{c.textContent='Lesson complete · Get your certificate';c.href='#finish'}
+  var sb=document.getElementById('submitbtn'),cb=document.getElementById('certbtn');
+  sb.setAttribute('aria-disabled',all?'false':'true');cb.disabled=!all;
+  if(S.name&&!document.getElementById('certname').value)document.getElementById('certname').value=S.name;
+  postHeight();
+}
+function done(k){S[k]=true;save();render()}
+function fb(act,ok,msg){var p=act.querySelector('.fb');p.className='fb '+(ok?'ok':'no');p.textContent=msg}
+
+/* A1 drag the words (tap to place) */
+(function(){var a=document.getElementById('a1'),sel=null;
+ var chips=a.querySelectorAll('.chip'),blanks=a.querySelectorAll('.blank');
+ chips.forEach(function(c){c.setAttribute('aria-pressed','false');c.addEventListener('click',function(){chips.forEach(function(x){x.setAttribute('aria-pressed','false')});sel=c;c.setAttribute('aria-pressed','true')})});
+ blanks.forEach(function(b){b.addEventListener('click',function(){
+   b.classList.remove('right','wrong');
+   if(b.dataset.val){var back=[].find.call(chips,function(x){return x.textContent===b.dataset.val});if(back)back.classList.remove('used');b.dataset.val='';b.innerHTML='&nbsp;';b.classList.remove('filled');if(!sel)return}
+   if(!sel)return;b.dataset.val=sel.textContent;b.textContent=sel.textContent;b.classList.add('filled');sel.classList.add('used');sel.setAttribute('aria-pressed','false');sel=null})});
+ a.querySelector('.check').addEventListener('click',function(){var r=0;blanks.forEach(function(b){var ok=b.dataset.val===b.dataset.answer;b.classList.toggle('right',ok);b.classList.toggle('wrong',!!b.dataset.val&&!ok);if(ok)r++});
+   if(r===blanks.length){fb(a,true,'All four correct. That is how our statement of faith describes Scripture.');done('p1')}else fb(a,false,r+' of '+blanks.length+' correct. Tap a red blank to clear it and try again.')});
+})();
+
+/* A2 multiple choice */
+(function(){var a=document.getElementById('a2');
+ a.querySelectorAll('fieldset').forEach(function(fs){var opts=fs.querySelectorAll('.opt');opts.forEach(function(o){o.setAttribute('aria-pressed','false');o.addEventListener('click',function(){opts.forEach(function(x){x.setAttribute('aria-pressed','false');x.classList.remove('right','wrong')});o.setAttribute('aria-pressed','true')})})});
+ a.querySelector('.check').addEventListener('click',function(){var r=0,t=0;a.querySelectorAll('fieldset').forEach(function(fs){t++;var p=fs.querySelector('[aria-pressed="true"]');if(!p)return;var ok=p.dataset.right==='1';p.classList.add(ok?'right':'wrong');if(ok)r++});
+   if(r===t){fb(a,true,'Both correct. Trust the instrument, not your instincts.');done('p2')}else fb(a,false,r+' of '+t+' correct. Rewatch Part 2 if you need to, then try again.')});
+})();
+
+/* A3 sort */
+(function(){var a=document.getElementById('a3'),sel=null;
+ var st=a.querySelectorAll('.stmt'),bins=a.querySelectorAll('.bin');
+ st.forEach(function(s){s.setAttribute('aria-pressed','false');s.addEventListener('click',function(){st.forEach(function(x){x.setAttribute('aria-pressed','false')});sel=s;s.setAttribute('aria-pressed','true')})});
+ bins.forEach(function(b){b.addEventListener('click',function(){if(!sel)return;var p=document.createElement('span');p.className='placed';p.textContent=sel.textContent;p.dataset.want=sel.dataset.bin;p._src=sel;b.appendChild(p);sel.hidden=true;sel.setAttribute('aria-pressed','false');sel=null;b.classList.remove('right','wrong')})});
+ a.querySelector('.check').addEventListener('click',function(){var placed=a.querySelectorAll('.placed');if(placed.length<st.length){fb(a,false,'Place all four statements first.');return}
+   var r=0;bins.forEach(function(b){var ok=true;b.querySelectorAll('.placed').forEach(function(p){if(p.dataset.want!==b.dataset.bin)ok=false;else r++});b.classList.toggle('right',ok&&b.querySelector('.placed'));b.classList.toggle('wrong',!ok)});
+   if(r===st.length){fb(a,true,'All four sorted correctly. Only one of these voices is the final authority.');done('p3')}else{fb(a,false,r+' of 4 correct. The statements in red bins go back to the list; try again.');bins.forEach(function(b){b.querySelectorAll('.placed').forEach(function(p){if(p.dataset.want!==b.dataset.bin){p._src.hidden=false;p.remove()}})})}});
+})();
+
+/* A4 match */
+(function(){var a=document.getElementById('a4');
+ a.querySelector('.check').addEventListener('click',function(){var r=0,s=a.querySelectorAll('select');s.forEach(function(x){var ok=x.value===x.dataset.answer;x.style.background=ok?'var(--okbg)':(x.value?'var(--nobg)':'#fff');if(ok)r++});
+   if(r===s.length){fb(a,true,'All three matched. The Bible claims to be true, and Jesus trusted it.');done('p4')}else fb(a,false,r+' of 3 matched. Try again.')});
+})();
+
+/* A5 branching scenario */
+(function(){var a=document.getElementById('a5'),stage=document.getElementById('a5stage');
+ var steps=[
+  {q:'A friend says, "I follow Jesus\' words in red. Paul\'s letters are just his opinions." What do you say first?',opts:[
+   ['Peter calls Paul\'s letters Scripture, right alongside "the rest of the Scriptures" (2 Peter 3:15–16).',1,'Good start. You pointed to what Scripture says about itself.'],
+   ['You\'re right, Jesus\' words count most.',0,'That sets Jesus against the rest of the Bible. Jesus is the key to reading all of it, not a filter for setting parts aside. Try again.'],
+   ['Change the subject.',0,'Your friend is flying in the clouds. This is a chance to point to the instrument. Try again.']]},
+  {q:'Your friend asks, "So what does it mean that Jesus is the criterion for reading the Bible?" You answer:',opts:[
+   ['The Gospels outrank the rest of the Bible.',0,'That is the reading the 2000 wording was written to correct. Try again.'],
+   ['All Scripture points to Christ, and we read it the way Jesus did (Luke 24:27, 44).',1,'Exactly. All Scripture is a testimony to Christ.'],
+   ['Only the parts that mention Jesus by name are for us.',0,'Jesus said the Law, the Prophets and the Psalms all speak of Him. Try again.']]}];
+ function show(i){stage.innerHTML='';var s=steps[i];var q=document.createElement('p');q.style.fontSize='15px';q.textContent=(i+1)+'. '+s.q;stage.appendChild(q);
+  s.opts.forEach(function(o){var b=document.createElement('button');b.className='opt';b.textContent=o[0];b.addEventListener('click',function(){
+    stage.querySelectorAll('.opt').forEach(function(x){x.classList.remove('right','wrong')});b.classList.add(o[1]?'right':'wrong');fb(a,!!o[1],o[2]);
+    if(o[1]){if(i<steps.length-1){var n=document.createElement('button');n.className='btn dark ra';n.textContent='Continue';n.addEventListener('click',function(){a.querySelector('.fb').textContent='';show(i+1)});stage.appendChild(n)}else{done('p5');fb(a,true,o[2]+' Scenario complete.')}}
+    postHeight()});stage.appendChild(b)});postHeight()}
+ show(0);
+})();
+
+/* Flight Check */
+(function(){var Q=[
+ {t:'mc',k:'Multiple choice',q:'According to our statement of faith, what is "the supreme standard by which all human conduct, creeds, and religious opinions should be tried"?',o:['The Holy Bible','The church\'s traditions','Human reason','Personal experience'],a:[0],why:'The article on Scripture names the Bible as the supreme standard.'},
+ {t:'ms',k:'Select all that apply',q:'Which reasons does the lesson give for trusting the Bible? Select all that apply.',o:['The Bible itself claims to be true','Jesus trusted it, and He rose from the dead','It is the oldest book in the world','Most people agree with it'],a:[0,1],why:'Psalm 19:7 shows the Bible\'s own claim, and Jesus\' view of Scripture, backed by His resurrection, settles it.'},
+ {t:'mc',k:'True or false',q:'Your friend says, "When science and the Bible disagree, reason should decide." According to our statement of faith, that\'s right.',o:['True','False'],a:[1],why:'Reason matters, but Scripture is the final authority, even over human reason.'},
+ {t:'mc',k:'Multiple choice',q:'What does "the criterion by which the Bible is to be interpreted is Jesus Christ" mean?',o:['All Scripture points to Christ','Only the words of Jesus carry authority','Paul\'s letters are optional','The Gospels replace the Old Testament'],a:[0],why:'The 2000 wording makes it plain: all Scripture is a testimony to Christ.'},
+ {t:'ord',k:'Put in order',q:'Put Josh\'s flight story in order.',o:['The plane flew into a cloud bank','He asked the instructor, "What do I do?"','She told him to make a 180-degree turn','He watched the compass through the turn','They flew out of the cloud'],why:'Trust your instruments, not your instincts.'},
+ {t:'mc',k:'Multiple choice',q:'In 2 Peter 3:15–16, how does Peter describe Paul\'s letters?',o:['Alongside "the rest of the Scriptures"','As Paul\'s private opinions','As less important than the Gospels','As written for the first century only'],a:[0],why:'Peter puts Paul\'s letters on par with the rest of Scripture.'}];
+ var stage=document.getElementById('fcstage'),chk=document.getElementById('fccheck'),nxt=document.getElementById('fcnext'),fbp=document.getElementById('fcfb');
+ var i=0,score=0,checked=false,order=[],retake=false;
+ function shuffle(n){var a=[];for(var j=0;j<n;j++)a.push(j);for(j=n-1;j>0;j--){var r=Math.floor(Math.random()*(j+1));var t=a[j];a[j]=a[r];a[r]=t}if(a.join()===Array.from({length:n},function(_,k){return k}).join())a.reverse();return a}
+ function show(){checked=false;fbp.textContent='';fbp.className='fb';nxt.hidden=true;chk.hidden=false;stage.innerHTML='';
+  document.getElementById('fccount').textContent='Question '+(i+1)+' of '+Q.length;document.getElementById('fcbar').style.width=(i/Q.length*100)+'%';
+  var q=Q[i];var k=document.createElement('p');k.className='ra';k.style.fontSize='12px';k.style.color='#DDDCDA';k.textContent=q.k;stage.appendChild(k);
+  var p=document.createElement('p');p.style.fontSize='17px';p.style.lineHeight='1.6';p.textContent=q.q;stage.appendChild(p);
+  if(q.t==='ord'){order=shuffle(q.o.length);var box=document.createElement('div');box.className='stack';box.style.gap='6px';stage.appendChild(box);drawOrder(box)}
+  else{var g=document.createElement('div');g.className=q.o.length===2?'grid2':'stack';g.style.gap='8px';q.o.forEach(function(t,j){var b=document.createElement('button');b.className='opt';b.textContent=t;b.dataset.j=j;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(checked)return;if(q.t==='mc')g.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'&&q.t==='ms'?'false':'true')});g.appendChild(b)});stage.appendChild(g)}
+  postHeight()}
+ function drawOrder(box){box.innerHTML='';order.forEach(function(j,pos){var r=document.createElement('div');r.className='order-row';r.dataset.j=j;var s=document.createElement('span');s.textContent=(pos+1)+'. '+Q[i].o[j];var up=document.createElement('button');up.textContent='↑';up.setAttribute('aria-label','Move up: '+Q[i].o[j]);up.disabled=pos===0||checked;up.addEventListener('click',function(){order.splice(pos,1);order.splice(pos-1,0,j);drawOrder(box)});var dn=document.createElement('button');dn.textContent='↓';dn.setAttribute('aria-label','Move down: '+Q[i].o[j]);dn.disabled=pos===order.length-1||checked;dn.addEventListener('click',function(){order.splice(pos,1);order.splice(pos+1,0,j);drawOrder(box)});r.appendChild(s);r.appendChild(up);r.appendChild(dn);box.appendChild(r)});postHeight()}
+ chk.addEventListener('click',function(){if(retake){retake=false;chk.textContent='Check answer';i=0;score=0;show();return}var q=Q[i],ok;
+  if(q.t==='ord'){ok=order.every(function(j,p){return j===p});stage.querySelectorAll('.order-row').forEach(function(r,p){r.classList.add(+r.dataset.j===p?'right':'wrong')})}
+  else{var picked=[].map.call(stage.querySelectorAll('.opt[aria-pressed="true"]'),function(b){return +b.dataset.j});if(!picked.length){fbp.className='fb no';fbp.textContent='Choose an answer first.';return}
+   ok=picked.length===q.a.length&&picked.every(function(j){return q.a.indexOf(j)>-1});stage.querySelectorAll('.opt').forEach(function(b){var j=+b.dataset.j;if(q.a.indexOf(j)>-1)b.classList.add('right');else if(b.getAttribute('aria-pressed')==='true')b.classList.add('wrong')})}
+  checked=true;if(ok)score++;fbp.className='fb '+(ok?'ok':'no');fbp.textContent=(ok?'Correct. ':'Not quite. ')+q.why;chk.hidden=true;nxt.hidden=false;nxt.textContent=i<Q.length-1?'Next question':'See my score';postHeight()});
+ nxt.addEventListener('click',function(){if(i<Q.length-1){i++;show();return}
+  var pass=score>=5;document.getElementById('fcbar').style.width='100%';stage.innerHTML='';var p=document.createElement('p');p.style.fontSize='20px';p.className='ra';p.textContent='Your score: '+score+' of '+Q.length+' ('+Math.round(score/Q.length*100)+'%)';stage.appendChild(p);
+  fbp.className='fb '+(pass?'ok':'no');fbp.textContent=pass?'You passed the Flight Check. Head to Finish the course below.':'You need 5 of 6 to pass. Review the parts and try again.';
+  if(pass){S.fc=true;S.fcScore=score;save();render()}
+  nxt.hidden=true;chk.hidden=false;chk.textContent='Retake the Flight Check';retake=true;postHeight()});
+ show();
+})();
+
+/* Finish */
+var nameIn=document.getElementById('certname');
+nameIn.addEventListener('input',function(){S.name=nameIn.value;save()});
+document.getElementById('submitbtn').addEventListener('click',function(e){if(this.getAttribute('aria-disabled')==='true'){e.preventDefault()}});
+document.getElementById('certbtn').addEventListener('click',function(){var nm=(nameIn.value||'').trim();if(!nm){nameIn.focus();nameIn.setAttribute('aria-invalid','true');return}nameIn.removeAttribute('aria-invalid');makeCert(nm)});
+document.getElementById('reset').addEventListener('click',function(){if(window.confirm('Clear your progress for this lesson?')){S={};save();location.reload()}});
+
+function makeCert(nm){var W=2200,H=1700,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
+ var go=function(){x.fillStyle='#fff';x.fillRect(0,0,W,H);x.strokeStyle='#6D6E71';x.lineWidth=3;x.strokeRect(80,80,W-160,H-160);
+  x.textAlign='center';x.fillStyle='#9D3321';x.fillRect(W/2-36,200,72,72);
+  x.fillStyle='#323232';x.font='600 54px Raleway, Arial';x.fillText('COLUMBUS AVENUE',W/2,350);x.font='600 30px Raleway, Arial';x.fillStyle='#6D6E71';x.fillText('B A P T I S T   C H U R C H',W/2,400);
+  x.font='600 34px Raleway, Arial';x.fillText('C O L U M B U S U',W/2,540);
+  x.fillStyle='#9D3321';x.font='600 104px Raleway, Arial';x.fillText('CERTIFICATE OF COMPLETION',W/2,670);x.fillRect(W/2-70,715,140,6);
+  x.fillStyle='#6D6E71';x.font='italic 300 40px Merriweather, Georgia';x.fillText('This certifies that',W/2,830);
+  x.fillStyle='#323232';var fs=88;x.font='700 '+fs+'px Merriweather, Georgia';while(x.measureText(nm).width>1500&&fs>40){fs-=4;x.font='700 '+fs+'px Merriweather, Georgia'}x.fillText(nm,W/2,960);
+  x.fillStyle='#6D6E71';x.fillRect(W/2-560,1000,1120,2);
+  x.fillStyle='#323232';x.font='300 40px Merriweather, Georgia';x.fillText('has completed the on-demand course',W/2,1090);
+  x.font='600 58px Raleway, Arial';x.fillText('OUR STATEMENT OF FAITH 1: THE BIBLE',W/2,1180);
+  x.fillStyle='#6D6E71';x.font='300 34px Merriweather, Georgia';x.fillText('Taught by Dr. Josh Vaughan',W/2,1245);
+  var d=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  x.textAlign='left';x.fillStyle='#323232';x.font='700 40px Merriweather, Georgia';x.fillText(d,200,1480);x.fillStyle='#6D6E71';x.font='600 24px Raleway, Arial';x.fillText('DATE',200,1525);
+  x.textAlign='right';x.fillText('COLUMBUS AVENUE BAPTIST CHURCH · WACO, TEXAS',W-200,1525);
+  try{c.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='ColumbusU Certificate - The Bible - '+nm.replace(/[^A-Za-z0-9 .-]/g,'')+'.png';document.body.appendChild(a);a.click();a.remove()},'image/png')}catch(e){alert('Your browser could not create the certificate file.')}};
+ if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load('600 40px Raleway'),document.fonts.load('700 40px Merriweather'),document.fonts.load('italic 300 40px Merriweather')]).then(go,go)}else go()}
+
+/* Tell a host page (cabcwaco.org) how tall we are */
+var lastH=0;function postHeight(){var h=document.documentElement.scrollHeight;if(h!==lastH&&window.parent!==window){lastH=h;window.parent.postMessage({type:'columbusu-height',height:h},'*')}}
+if(window.ResizeObserver)new ResizeObserver(postHeight).observe(document.body);window.addEventListener('load',postHeight);
+document.querySelectorAll('details').forEach(function(d){d.addEventListener('toggle',postHeight)});
+render();
+})();
+</script>
+</body>
+</html>
