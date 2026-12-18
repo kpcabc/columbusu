@@ -149,7 +149,6 @@ footer{border-top:1px solid var(--line);padding:20px;text-align:center;font-size
 <div class="rule"></div>
 <p class="lead">One God in three persons: Father, Son and Holy Spirit. Learn what our statement of faith says about the Trinity, which analogies get it wrong, and why the doctrine matters for salvation and for love.</p>
 <p class="meta">Dr. Josh Vaughan · About 30 minutes · 5 short videos · 5 activities and a Flight Check</p>
-<a class="btn ra" id="continue" href="#part1">Start the lesson</a>
 </section>
 <section class="box top3" aria-labelledby="goals">
 <h2 class="ra" id="goals" style="font-size:15px;margin-bottom:8px">In this lesson you will</h2>
@@ -239,7 +238,7 @@ function render(){
   document.querySelectorAll('#outline li').forEach(function(li){var k=li.dataset.k;var d=k==='fin'?all:!!S[k];li.querySelector('.tick').textContent=d?'✓':'';li.classList.remove('current');if(!d&&!cur)cur=li});
   if(cur)cur.classList.add('current');
   var c=document.getElementById('continue');
-  if(cur){c.textContent=n===0&&!S.fc?'Start the lesson':'Continue: '+cur.querySelector('a').textContent.replace(/^\d · /,'');c.href=cur.querySelector('a').getAttribute('href')}else{c.textContent='Lesson complete · Get your certificate';c.href='#finish'}
+  if(!c){}else if(cur){c.textContent=n===0&&!S.fc?'Start the lesson':'Continue: '+cur.querySelector('a').textContent.replace(/^\d · /,'');c.href=cur.querySelector('a').getAttribute('href')}else{c.textContent='Lesson complete · Get your certificate';c.href='#finish'}
   var sb=document.getElementById('submitbtn'),cb=document.getElementById('certbtn');
   sb.setAttribute('aria-disabled',all?'false':'true');cb.disabled=!all;
   if(S.name&&!document.getElementById('certname').value)document.getElementById('certname').value=S.name;
